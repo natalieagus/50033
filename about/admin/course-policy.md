@@ -211,14 +211,14 @@ If you directly incorporate substantial third-party code, assets, text, tutorial
 
 Different assessments permit different levels of collaboration.
 
-| Assessment                     | Collaboration           |
-| ------------------------------ | ----------------------- |
-| **Game Project**               | Group work              |
-| **Lab Submission**             | Individual or pair work |
-| **Individual Homework**        | Individual              |
-| **Lab Presentation**           | Group                   |
-| **Midterm Part A (Theory) **   | Individual              |
-| **Midterm Part B (Game Jam) ** | Individual              |
+| Assessment                    | Collaboration           |
+| ----------------------------- | ----------------------- |
+| **Game Project**              | Group work              |
+| **Lab Submission**            | Individual or pair work |
+| **Individual Homework**       | Individual              |
+| **Lab Presentation**          | Group                   |
+| **Midterm Part A (Theory)**   | Individual              |
+| **Midterm Part B (Game Jam)** | Individual              |
 
 Always follow the instructions for the specific assessment if they impose additional restrictions.
 
