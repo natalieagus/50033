@@ -43,6 +43,7 @@ Use these for prototyping, polishing, or exploring game ideas. All sources are U
 | ---------------------------- | ----------------------------------------------------- | --------------------------------------------------------- |
 | **Kenney 3D Packs**          | [kenney.nl/assets](https://www.kenney.nl/assets)      | Modular 3D props, levels, UI                              |
 | **Quaternius**               | [quaternius.com](https://quaternius.com)              | Large collection of stylized, rigged 3D models (low-poly) |
+| **Grab3D**                   | [grab3d.com](https://grab3d.com)                      | 2,500+ CC0 models in GLB/FBX, themed kits, rigged characters |
 | **Unity Asset Store (Free)** | [assetstore.unity.com](https://assetstore.unity.com/) | Prototype packs, particles, simple environments           |
 
 ### 💲 Paid 3D Assets
