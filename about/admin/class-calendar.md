@@ -272,22 +272,21 @@ The slides for Lab 5 Presentation is not included as part of possible "problems"
 
 ### Final Game Project Presentation & Final GDD
 
-**Due: Thursday, 10 December 2026, 09:00**
+**Due: Friday, 11 December 2026, 11:00**
 
 |                  |                          |
 | ---------------- | ------------------------ |
 | **Presentation** | TBC                      |
-| **Venue**        | Regular cohort classroom |
-| **Food**         | Provided at TBC          |
+| **Venue**        | TBC |
 
-### Code Submission Procedure TBC
+
 
 ### eDimension Submission
 
 Submit:
 
 - **PDF of your final GDD**
-- **Link to your public repo**
+- **Link to your public repo** + zipped project of your game if possible
 - Your game executable
 - **Recorded gameplay video**, uploaded directly or provided through a downloadable link
 - Do **not** submit a YouTube link
