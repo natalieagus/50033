@@ -274,13 +274,6 @@ The slides for Lab 5 Presentation is not included as part of possible "problems"
 
 **Due: Friday, 11 December 2026, 11:00**
 
-|                  |                          |
-| ---------------- | ------------------------ |
-| **Presentation** | TBC                      |
-| **Venue**        | TBC |
-
-
-
 ### eDimension Submission
 
 Submit:
