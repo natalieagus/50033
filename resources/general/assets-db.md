@@ -23,6 +23,7 @@ Use these for prototyping, polishing, or exploring game ideas. All sources are U
 | **Itch.io (Free Assets)** | [itch.io/game-assets/free](https://itch.io/game-assets/free)   | Tons of tilesets, characters, UI kits                      |
 | **Quaternius**            | [quaternius.com](https://quaternius.com)                       | Some 2D packs, mostly 3D, simple & modular                 |
 | **Kaylousberg**           | [kaylousberg.itch.io](https://kaylousberg.itch.io)             | Whimsical pixel art environments and characters            |
+| **SpriteAI.io**           | [spriteai.io/free-sprite-sheets](https://spriteai.io/free-sprite-sheets) | Animated character strips with frame data (CC BY 4.0, attribution required) |
 | **Kevins-Moms-House**     | [kevins-moms-house.itch.io](https://kevins-moms-house.itch.io) | Clean 1-bit and retro pixel assets                         |
 | **Spriters Resource**     | [spriters-resource.com](https://www.spriters-resource.com)     | Massive free sprite collection                             |
 
